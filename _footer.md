@@ -1,0 +1,1 @@
+Le footer qu'on voit sur toutes les pages
